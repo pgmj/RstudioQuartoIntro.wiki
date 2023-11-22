@@ -3,3 +3,4 @@ This is a list of things that I plan to add to the content at some point in time
 - `library(modelsummary)` and how to export tables to Word/etc (maybe replace other table-making functions currently used as examples)
 - more on `library(marginaleffects)`, including `avg_slopes()` and `plot_predictions()`
 - Bayesian models with `library(brms)`
+- https://www.learn-mlms.com/ ?
