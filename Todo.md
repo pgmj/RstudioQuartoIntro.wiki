@@ -4,3 +4,4 @@ This is a list of things that I plan to add to the content at some point in time
 - more on `library(marginaleffects)`, including `avg_slopes()` and `plot_predictions()`
 - Bayesian models with `library(brms)`
 - https://www.learn-mlms.com/ ?
+- on centering variables: https://blog.msbstats.info/posts/2024-01-21-centering-101/
