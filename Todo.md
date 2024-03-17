@@ -6,3 +6,4 @@ This is a list of things that I plan to add to the content at some point in time
 - https://www.learn-mlms.com/ ?
 - on centering variables: https://blog.msbstats.info/posts/2024-01-21-centering-101/
 - visualizing collinearity: https://friendly.github.io/VisCollin/
+- Dharma for residuals, maybe gvlma also
